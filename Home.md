@@ -7,5 +7,5 @@ Off = 1             | 0              | 0              | Off
 ProgramSelected = 3 | 0              | 1              | Starting
 WaitingToStart = 4  | 0              | 1              | Starting
 InUse = 5           | 1              | 1              | Running
-Finished = 7        | 0              | 1              | Starting
-Cancelled = 9       | 0              | 1              | Starting 
+Finished = 7        | 1              | 0              | Stopping
+Cancelled = 9       | 1              | 0              | Stopping 
